@@ -1,0 +1,13 @@
+ Volume in drive D has no label.
+ Volume Serial Number is 3788-B361
+
+ Directory of D:\windows\System32\config
+
+12/09/2026  07:24 PM       958,922,752 COMPONENTS
+07/15/2016  10:04 PM                 0 COMPONENTS.LOG1
+07/15/2016  10:04 PM                 0 COMPONENTS.LOG2
+12/09/2026  09:14 AM            65,536 COMPONENTS{b30b23f6-4b70-11e6-80e6-e41d2d18dfd0}.TM.blf
+12/09/2026  09:14 AM           524,288 COMPONENTS{b30b23f6-4b70-11e6-80e6-e41d2d18dfd0}.TMContainer00000000000000000001.regtrans-ms
+11/11/2026  02:42 PM           524,288 COMPONENTS{b30b23f6-4b70-11e6-80e6-e41d2d18dfd0}.TMContainer00000000000000000002.regtrans-ms
+               6 File(s)    960,036,864 bytes
+               0 Dir(s)  67,818,409,984 bytes free
